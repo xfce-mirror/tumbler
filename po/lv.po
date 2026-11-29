@@ -42,11 +42,11 @@ msgstr "RGB krāsu telpa"
 
 #: tumbler/tumbler-error.h:41
 msgid "Thumbnail could not be inferred from file contents"
-msgstr "No faila satura neizdevās iegūt sīktēlu"
+msgstr "No datnes satura neizdevās iegūt sīktēlu"
 
 #: tumbler/tumbler-error.h:42
 msgid "Only local files are supported"
-msgstr "Tiek atbalstīti tikai lokāli faili"
+msgstr "Tiek atbalstītas tikai lokālas datnes"
 
 #: tumbler/tumbler-error.h:43
 #, c-format
@@ -61,12 +61,12 @@ msgstr "Neizdevās saglabāt sīktēlu „%s”"
 #: tumbler/tumbler-error.h:45
 #, c-format
 msgid "The file \"%s\" is a thumbnail itself"
-msgstr "Fails „%s” pats ir sīktēls"
+msgstr "Datne „%s” pats ir sīktēls"
 
 #: tumbler/tumbler-error.h:46
 #, c-format
 msgid "No thumbnailer available for \"%s\""
-msgstr "Failam „%s” nav pieejama sīktēlu veidotāja"
+msgstr "Datnei „%s” nav pieejama sīktēlu veidotāja"
 
 #: tumbler/tumbler-error.h:47
 msgid "The thumbnailer service is shutting down"
@@ -110,13 +110,13 @@ msgstr "Neizdevās inicializēt freetype: %s"
 #: plugins/font-thumbnailer/font-thumbnailer.c:435
 #, c-format
 msgid "Could not load file contents: %s"
-msgstr "Neizdevās ielādēt faila saturu: %s"
+msgstr "Neizdevās ielādēt datnes saturu: %s"
 
 #. the font file could not be loaded, emit an error signal
 #: plugins/font-thumbnailer/font-thumbnailer.c:455
 #, c-format
 msgid "Could not open font file: %s"
-msgstr "Neizdevās atvērt fonta failu: %s"
+msgstr "Neizdevās atvērt fonta datni: %s"
 
 #. emit an error signal
 #: plugins/font-thumbnailer/font-thumbnailer.c:480
