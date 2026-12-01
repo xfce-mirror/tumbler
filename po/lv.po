@@ -61,12 +61,12 @@ msgstr "Neizdevās saglabāt sīktēlu „%s”"
 #: tumbler/tumbler-error.h:45
 #, c-format
 msgid "The file \"%s\" is a thumbnail itself"
-msgstr "Datne „%s” pats ir sīktēls"
+msgstr "Datne „%s” pati ir sīktēls"
 
 #: tumbler/tumbler-error.h:46
 #, c-format
 msgid "No thumbnailer available for \"%s\""
-msgstr "Datnei „%s” nav pieejama sīktēlu veidotāja"
+msgstr "Datnei „%s” nav pieejams sīktēlu veidotājs"
 
 #: tumbler/tumbler-error.h:47
 msgid "The thumbnailer service is shutting down"
