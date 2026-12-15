@@ -1,3 +1,37 @@
+4.21.2 (2026-12-15)
+======
+- I18n: Update po/LINGUAS list
+- build: Simplify libintl management
+- gobject-linter: Fix use_g_source_once
+- gobject-linter: Fix use_g_set_str
+- gobject-linter: Fix use_clear_functions
+- build: Bump requirements for Xfce 4.22
+- raw-thumbnailer: add missing MIME type for Canon CR3
+- odf-thumbnailer: Call gsf_(init|shutdown)
+- Remove acinclude.m4
+- Support new matroska mime types
+- Remove G_GNUC_CONST
+- cppcheck: Fix assertWithSideEffect
+- cppcheck: Fix unusedVariable
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix unreadVariable
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix g_error_leak
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix inconsistent_function_signature
+- gobject-linter: Fix matching_declare_define
+- gobject-linter: Fix missing_implementation
+- gobject-linter: Fix g_param_spec_static_strings
+- Add missing chain up to parent class
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- Handle cases where there are no plugins gracefully
+- desktop-thumbnailer: Don't use GIOStream to get thumbnail pixbuf
+- Translation Updates:
+  Czech, Dutch, Georgian, Lao, Latin, Latvian
+
 4.21.1 (2025-12-29)
 ======
 - build: Rename POTFILES.in to POTFILES

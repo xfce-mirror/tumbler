@@ -1,7 +1,7 @@
 project(
   'tumbler',
   'c',
-version : '4.21.1-dev',
+version : '4.21.2',
   license : 'GPL-2.0-or-later',
   meson_version : '>= 0.61.0',
   default_options : ['c_std=gnu11', 'buildtype=debugoptimized', 'warning_level=2']
@@ -9,7 +9,7 @@ version : '4.21.1-dev',
 
 project_namespace = 'xfce'
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
-copyright_year = '2025'
+copyright_year = '2026'
 tumbler_version_api = '1'
 tumbler_plugin_directory = get_option('prefix') / get_option('libdir') / 'tumbler-@0@'.format(tumbler_version_api) / 'plugins'
 
